@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="type" android:icon="@drawable/shortcut_type" android:shortcutShortLabel="@string/type" android:shortcutLongLabel="@string/type_long">
+        <intent android:action="com.mediumdev.tvremote.TYPE" android:targetPackage="com.mediumdev.tvremote" android:targetClass="com.mediumdev.tvremote.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="apps" android:icon="@drawable/shortcut_apps" android:shortcutShortLabel="@string/apps">
+        <intent android:action="com.mediumdev.tvremote.APPS" android:targetPackage="com.mediumdev.tvremote" android:targetClass="com.mediumdev.tvremote.MainActivity" />
+    </shortcut>
+</shortcuts>

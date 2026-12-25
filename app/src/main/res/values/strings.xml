@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Remote</string>
+    <string name="open_on_tv">Open on the TV</string>
+    <string name="opened_on">Opened on %1$s</string>
+    <string name="not_reachable">%1$s can\'t be reached</string>
+    <string name="no_link">No link to open</string>
+    <string name="lock_screen">Lock screen remote</string>
+    <string name="mute">Mute</string>
+    <string name="power">Power</string>
+    <string name="play_pause">Play or pause</string>
+    <string name="volume_up">Louder</string>
+    <string name="volume_down">Quieter</string>
+    <string name="type">Type</string>
+    <string name="type_long">Type on the TV</string>
+    <string name="apps">Apps</string>
+</resources>

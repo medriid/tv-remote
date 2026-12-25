@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/open"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_ground"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="6dp">
+    <ImageView
+        android:id="@+id/power"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_key"
+        android:contentDescription="@string/power"
+        android:scaleType="center"
+        android:src="@drawable/ic_power"
+        android:tint="@color/widget_ink" />
+    <ImageView
+        android:id="@+id/down"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_key"
+        android:contentDescription="@string/volume_down"
+        android:scaleType="center"
+        android:src="@drawable/ic_minus"
+        android:tint="@color/widget_ink" />
+    <ImageView
+        android:id="@+id/mute"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_key"
+        android:contentDescription="@string/mute"
+        android:scaleType="center"
+        android:src="@drawable/ic_volume_x"
+        android:tint="@color/widget_ink" />
+    <ImageView
+        android:id="@+id/up"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_key"
+        android:contentDescription="@string/volume_up"
+        android:scaleType="center"
+        android:src="@drawable/ic_plus"
+        android:tint="@color/widget_ink" />
+    <ImageView
+        android:id="@+id/play"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_key"
+        android:contentDescription="@string/play_pause"
+        android:scaleType="center"
+        android:src="@drawable/ic_play_filled"
+        android:tint="@color/widget_ink" />
+</LinearLayout>
